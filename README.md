@@ -22,14 +22,6 @@
 
 ---
 
-## 🎥 Demo
-
-[![Runway Next Door video demo](https://img.youtube.com/vi/_1ZQSwRxlYg/hqdefault.jpg)](https://youtu.be/_1ZQSwRxlYg)
-
-**Try it yourself:** [mattjunior039.github.io/runway-next-door](https://mattjunior039.github.io/runway-next-door/)
-
----
-
 ## The idea
 
 Almost all US air travel goes through about **95 large hub airports**, so most people drive a long way, then wait in long security lines, to fly somewhere they could have reached faster.
