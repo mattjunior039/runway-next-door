@@ -6,12 +6,6 @@
 
 **On-demand, 30-seat hybrid-electric flights from the paved runway already in your neighborhood.**
 
-<br>
-
-[![Award: $5,000 from RTX](https://img.shields.io/badge/🏆_Award-%245%2C000_from_RTX-FFB81C?style=for-the-badge&labelColor=0B1A2E)](#-recognition)
-[![Live demo](https://img.shields.io/badge/Live_Demo-Open_the_map-19E6C1?style=for-the-badge&labelColor=0B1A2E)](https://mattjunior039.github.io/runway-next-door/)
-[![Video](https://img.shields.io/badge/Video-Watch_on_YouTube-FF0000?style=for-the-badge&labelColor=0B1A2E&logo=youtube&logoColor=white)](https://youtu.be/_1ZQSwRxlYg)
-
 </div>
 
 ---
