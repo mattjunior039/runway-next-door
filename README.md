@@ -14,6 +14,9 @@
 
 > **Awarded $5,000 by RTX** for the Runway Next Door project.
 
+> [!NOTE]
+> This repository is only a small part of the overall project. It contains the interactive map prototype, which shows how a network of local runways could work.
+
 ---
 
 ## The idea
